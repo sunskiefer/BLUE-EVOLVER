@@ -1,0 +1,10 @@
+// Plays built-in presets and measures them. levels <data folder> <first> <last>
+use std::ffi::{CString, c_char, c_int, c_void}; use blueevolver::engine;
+#[unsafe(no_mangle)] extern "C" fn screen_start() {} #[unsafe(no_mangle)] extern "C" fn screen_stop() {}
+#[repr(C)] struct Api { create: extern "C" fn(*const c_char) -> *mut c_void, destroy: extern "C" fn(*mut c_void), midi: extern "C" fn(*mut c_void, *const u8, c_int), set: extern "C" fn(*mut c_void, *const c_char, *const c_char), get: *const c_void, render: extern "C" fn(*mut c_void, *mut i16, c_int), process: *const c_void, song: extern "C" fn(*mut c_void, f64, f64, c_int, c_int) }
+fn main() { let a: Vec<String> = std::env::args().collect(); let api = unsafe { &*(engine::mpc_engine() as *const Api) }; let c = |s: &str| CString::new(s).unwrap(); let p = (api.create)(c(&a[1]).as_ptr()); let s = engine::reg()[0].clone();
+    let run = |ms: usize| { let mut b = [0i16; 256]; let (mut pk, mut e, mut clip) = (0f64, 0f64, 0); let n = ms * 44100 / 128000; for _ in 0..n { (api.song)(p, -1.0, 120.0, 0, 128); while s.status() == 2 && s.ready() < 160 { std::thread::sleep(std::time::Duration::from_micros(300)); } (api.render)(p, b.as_mut_ptr(), 128); for x in b { let v = f64::from(x) / 32768.0; pk = pk.max(v.abs()); e += v * v; clip += i32::from(x.unsigned_abs() >= 32760); } } (pk, 10.0 * (e / (n * 256) as f64 + 1e-12).log10(), clip) };
+    run(20); while s.status() != 2 { std::thread::sleep(std::time::Duration::from_millis(50)); } run(60);
+    let m = |x: [u8; 3]| (api.midi)(p, x.as_ptr(), 3); let (f, l): (usize, usize) = (a[2].parse().unwrap(), a[3].parse().unwrap());
+    for i in f..=l { (api.set)(p, c("preset").as_ptr(), c(&i.to_string()).as_ptr()); run(90); let n = if i < 15 { 48 } else { 60 }; m([0x90, n, 105]); let x = run(300); let y = run(400); m([0x80, n, 0]); run(250); println!("{i:3} {:15} early {:.2}/{:.0}dB later {:.2}/{:.0}dB clip {}", s.m().name(), x.0, x.1, y.0, y.1, x.2 + y.2); m([0xB0, 123, 0]); }
+    std::process::exit(0) }

@@ -1,0 +1,18 @@
+[package]
+name = "blueevolver"
+version = "0.1.0"
+edition.workspace = true
+license = "MIT OR Apache-2.0"
+publish = false
+description = "BLUE-EVOLVER: Bluebox by Zerosize Audio on MPC OS (Gen 2). Port by L'Cronx."
+[lib]
+crate-type = ["staticlib", "rlib"]
+[dependencies]
+bluebox = { path = "../upstream/bluebox" }
+bluebox-board = { path = "../upstream/crates/bluebox-board" }
+bluebox-analog = { path = "../upstream/crates/bluebox-analog" }
+bluebox-os = { path = "../upstream/crates/bluebox-os" }
+pic18 = { path = "../upstream/crates/pic18" }
+fontdue = { version = "0.9", default-features = false, features = ["std", "hashbrown"] }
+miniz_oxide = "0.9"
+libc = "0.2"

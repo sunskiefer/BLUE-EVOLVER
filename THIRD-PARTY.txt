@@ -1,0 +1,16 @@
+BLUE-EVOLVER contains work by others. Each part keeps its own licence.
+
+Bluebox (upstream/crates, upstream/bluebox, art/wire.z, the design)   MIT OR Apache-2.0   Copyright (c) 2026 Zerosize Audio   https://github.com/zerosize-audio/bluebox
+  Commit in upstream/COMMIT. Tests and the desktop editor are left out. Changed for this port:
+  upstream/bluebox/src/engine.rs (run-ahead, one or several cores, native code switch), banks.rs and os_files.rs (some functions made public),
+  host.rs (the host side of the plugin's lib.rs, without the VST3/CLAP parts), lib.rs (new);
+  upstream/crates/bluebox-board/src/pipeline.rs, voices.rs, machine.rs (thread start hook, native code switch); Cargo.toml files (paths).
+cb-spmp (upstream/cb-spmp)   MIT OR Apache-2.0   Zerosize Audio   commit in upstream/cb-spmp/COMMIT
+Cranelift (compiled in)   Apache-2.0 WITH LLVM-exception   The Bytecode Alliance and contributors
+Other Rust libraries (versions in Cargo.lock)   MIT and/or Apache-2.0, or as stated in each
+MPC plugin wrapper and release tools (third_party)   MIT   Copyright (c) 2026 sd88me and contributors
+Geist and Geist Mono (art/*.ttf)   SIL Open Font License 1.1, text in art/OFL.txt
+Rust standard library   MIT OR Apache-2.0
+
+Licence texts: LICENSE-MIT, LICENSE-APACHE, and beside each part in the source.
+Sequential's operating system files and factory programs are not included.

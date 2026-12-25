@@ -1,0 +1,23 @@
+{
+ "name": "BLUE-EVOLVER",
+ "vendor": "L'Cronx",
+ "uid": "LcBE",
+ "version": 100,
+ "so": "blueevolver.so",
+ "params": "params.json",
+ "layout": "layout.conf",
+ "skin_post": "tools/skin_post.py",
+ "tile": "art/tile.png",
+ "programs": {
+  "param": "preset"
+ },
+ "targets": [
+  "aarch64"
+ ],
+ "defines": {
+  "SAMPLE_ACCURATE": 1,
+  "HAS_SONG_POS": 1,
+  "PARAM_TEXT_MAX": 48,
+  "MODULE_SUBDIR": "\"data\""
+ }
+}

@@ -1,0 +1,16 @@
+# BLUE-EVOLVER: Bluebox's engine by Zerosize Audio (upstream/) and the port's own crate.
+[workspace]
+resolver = "3"
+members = ["upstream/crates/*", "upstream/bluebox", "plugin"]
+exclude = ["upstream/cb-spmp"]
+[workspace.package]
+edition = "2024"
+rust-version = "1.97"
+license = "MIT OR Apache-2.0"
+[workspace.lints.clippy]
+all = "allow"
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+panic = "unwind"

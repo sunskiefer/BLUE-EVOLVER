@@ -1,0 +1,37 @@
+[package]
+name = "cb-spmp-handover"
+version = "2.2.0"
+edition = "2024"
+rust-version = "1.89"
+description = "CB-SPMP v3 thru-zero FM and hard-sync oscillator: exact Legendre projection, Lean/Anneal proofs, and a shootout against a 4096x reference"
+license = "MIT OR Apache-2.0"
+
+[features]
+default = []
+# Renders the Bluebox analog oscillator (https://github.com/zerosize-audio/bluebox) beside
+# CB-SPMP in `render_shootout`, and enables the `oscbench_cbspmp` lattice benchmark.
+bluebox-compare = ["dep:bluebox-oscbench", "dep:bluebox-analog"]
+# Renders FunDSP's band-limited oscillators (https://github.com/SamiPerttu/fundsp), an
+# independent third-party implementation, beside CB-SPMP in `render_shootout`.
+external-compare = ["dep:fundsp"]
+# Renders the Faust standard library's oscillators (https://faust.grame.fr, `oscillators.lib`:
+# PTR and DPW saws, DPW pulse and triangle, table and math sines) beside CB-SPMP; the C++ that
+# Faust generated from them is in `faust/gen/` and is compiled with `cc`.
+faust-compare = ["dep:cc"]
+
+[dependencies]
+fundsp = { version = "0.23", optional = true, default-features = false, features = ["std"] }
+bluebox-oscbench = { git = "https://github.com/zerosize-audio/bluebox", rev = "5647f66fca53361b9ad0b04ff76adfba2b558870", optional = true }
+bluebox-analog = { git = "https://github.com/zerosize-audio/bluebox", rev = "5647f66fca53361b9ad0b04ff76adfba2b558870", optional = true }
+
+[build-dependencies]
+cc = { version = "1", optional = true }
+
+[lints.clippy]
+# The formulas run over several arrays at once, with the index as in the specification.
+needless_range_loop = "allow"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

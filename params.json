@@ -1,0 +1,1838 @@
+{
+ "params": [
+  {
+   "key": "inst",
+   "name": "BLUE-EVOLVER",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "view",
+   "name": "VIEW",
+   "options": [
+    "Main",
+    "List"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "wheel",
+   "name": "LIST",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "dynamic_display": true
+  },
+  {
+   "key": "preset",
+   "name": "PRESET",
+   "min": 0,
+   "max": 511,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true,
+   "nudge_pct": 2
+  },
+  {
+   "key": "p0",
+   "name": "OSC 1 FREQUENCY",
+   "min": 0,
+   "max": 120,
+   "default": 24,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p1",
+   "name": "OSC 1 FINE",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p2",
+   "name": "OSC 1 SHAPE",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p3",
+   "name": "OSC 1 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p4",
+   "name": "OSC 2 FREQUENCY",
+   "min": 0,
+   "max": 120,
+   "default": 24,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p5",
+   "name": "OSC 2 FINE",
+   "min": 0,
+   "max": 100,
+   "default": 53,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p6",
+   "name": "OSC 2 SHAPE",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p7",
+   "name": "OSC 2 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p8",
+   "name": "OSC 3 FREQUENCY",
+   "min": 0,
+   "max": 120,
+   "default": 24,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p9",
+   "name": "OSC 3 FINE",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p10",
+   "name": "OSC 3 SHAPE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p11",
+   "name": "OSC 3 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p12",
+   "name": "OSC 4 FREQUENCY",
+   "min": 0,
+   "max": 120,
+   "default": 24,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p13",
+   "name": "OSC 4 FINE",
+   "min": 0,
+   "max": 100,
+   "default": 50,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p14",
+   "name": "OSC 4 SHAPE",
+   "min": 0,
+   "max": 127,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p15",
+   "name": "OSC 4 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p16",
+   "name": "FILTER CUTOFF",
+   "min": 0,
+   "max": 164,
+   "default": 120,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p17",
+   "name": "FILTER ENV AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p18",
+   "name": "FILTER ENV ATTACK",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p19",
+   "name": "FILTER ENV DECAY",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p20",
+   "name": "FILTER ENV SUSTAIN",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p21",
+   "name": "FILTER ENV RELEASE",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p22",
+   "name": "RESONANCE",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p23",
+   "name": "FILTER KEY AMOUNT",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p24",
+   "name": "VCA LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p25",
+   "name": "VCA ENV AMOUNT",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p26",
+   "name": "VCA ENV ATTACK",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p27",
+   "name": "VCA ENV DECAY",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p28",
+   "name": "VCA ENV SUSTAIN",
+   "min": 0,
+   "max": 100,
+   "default": 100,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p29",
+   "name": "VCA ENV RELEASE",
+   "min": 0,
+   "max": 110,
+   "default": 20,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p30",
+   "name": "OUTPUT PAN",
+   "options": [
+    "L/R FULL",
+    "L/R MOST",
+    "L/R SOME",
+    "MONO",
+    "R/L SOME",
+    "R/L MOST",
+    "R/L FULL"
+   ],
+   "default": 3,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p31",
+   "name": "PROGRAM VOLUME",
+   "min": 0,
+   "max": 100,
+   "default": 75,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p32",
+   "name": "FEEDBACK FREQUENCY",
+   "min": 0,
+   "max": 48,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p33",
+   "name": "FEEDBACK AMOUNT",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p34",
+   "name": "GRUNGE",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p35",
+   "name": "DELAY 1 TIME",
+   "min": 0,
+   "max": 166,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p36",
+   "name": "DELAY 1 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p37",
+   "name": "DELAY FEEDBACK",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p38",
+   "name": "DELAY TO FILTER",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p39",
+   "name": "OUTPUT HACK",
+   "min": 0,
+   "max": 14,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p40",
+   "name": "LFO 1 FREQUENCY",
+   "min": 0,
+   "max": 160,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p41",
+   "name": "LFO 1 SHAPE",
+   "options": [
+    "TRI",
+    "REV SAW",
+    "SAW",
+    "SQUARE",
+    "RANDOM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p42",
+   "name": "LFO 1 AMOUNT",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p43",
+   "name": "LFO 1 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p44",
+   "name": "LFO 2 FREQUENCY",
+   "min": 0,
+   "max": 160,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p45",
+   "name": "LFO 2 SHAPE",
+   "options": [
+    "TRI",
+    "REV SAW",
+    "SAW",
+    "SQUARE",
+    "RANDOM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p46",
+   "name": "LFO 2 AMOUNT",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p47",
+   "name": "LFO 2 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p48",
+   "name": "ENV 3 AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p49",
+   "name": "ENV 3 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p50",
+   "name": "ENV 3 ATTACK",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p51",
+   "name": "ENV 3 DECAY",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p52",
+   "name": "ENV 3 SUSTAIN",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p53",
+   "name": "ENV 3 RELEASE",
+   "min": 0,
+   "max": 110,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p54",
+   "name": "TRIGGER SELECT",
+   "min": 0,
+   "max": 13,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p55",
+   "name": "KEY OFF / TRANSPOSE",
+   "min": 0,
+   "max": 73,
+   "default": 37,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p56",
+   "name": "SEQ 1 DESTINATION",
+   "min": 0,
+   "max": 80,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p57",
+   "name": "SEQ 2 DESTINATION",
+   "min": 0,
+   "max": 80,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p58",
+   "name": "SEQ 3 DESTINATION",
+   "min": 0,
+   "max": 80,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p59",
+   "name": "SEQ 4 DESTINATION",
+   "min": 0,
+   "max": 80,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p60",
+   "name": "NOISE VOLUME",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p61",
+   "name": "EXTERNAL INPUT VOLUME",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p62",
+   "name": "EXTERNAL INPUT MODE",
+   "options": [
+    "STEREO",
+    "LEFT",
+    "RIGHT",
+    "L AUD R CTL"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p63",
+   "name": "INPUT HACK",
+   "min": 0,
+   "max": 14,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p64",
+   "name": "OSC 1 GLIDE",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p65",
+   "name": "SYNC 2 TO 1",
+   "options": [
+    "OFF",
+    "ON"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p66",
+   "name": "PROGRAM TEMPO",
+   "min": 30,
+   "max": 250,
+   "default": 120,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p67",
+   "name": "CLOCK DIVIDE",
+   "min": 0,
+   "max": 12,
+   "default": 6,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p68",
+   "name": "OSC 2 GLIDE",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p69",
+   "name": "OSC SLOP",
+   "min": 0,
+   "max": 5,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p70",
+   "name": "PITCH BEND RANGE",
+   "min": 0,
+   "max": 12,
+   "default": 2,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p71",
+   "name": "KEY MODE",
+   "options": [
+    "LOW",
+    "LOW RETRIG",
+    "HIGH",
+    "HIGH RETRIG",
+    "LAST",
+    "LAST RETRIG"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p72",
+   "name": "OSC 3 GLIDE",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p73",
+   "name": "FM 4 TO 3",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p74",
+   "name": "OSC 3 SHAPE MOD",
+   "options": [
+    "OFF",
+    "SEQ 1",
+    "SEQ 2",
+    "SEQ 3",
+    "SEQ 4"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p75",
+   "name": "RING MOD 4 TO 3",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p76",
+   "name": "OSC 4 GLIDE",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p77",
+   "name": "FM 3 TO 4",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p78",
+   "name": "OSC 4 SHAPE MOD",
+   "options": [
+    "OFF",
+    "SEQ 1",
+    "SEQ 2",
+    "SEQ 3",
+    "SEQ 4"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p79",
+   "name": "RING MOD 3 TO 4",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p80",
+   "name": "FILTER POLES",
+   "options": [
+    "2-POLE",
+    "4-POLE"
+   ],
+   "default": 1,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p81",
+   "name": "FILTER ENV VELOCITY",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p82",
+   "name": "FILTER AUDIO MOD",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p83",
+   "name": "FILTER SPLIT",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p84",
+   "name": "HIGHPASS",
+   "min": 0,
+   "max": 199,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p85",
+   "name": "MOD 1 SOURCE",
+   "min": 0,
+   "max": 26,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p86",
+   "name": "MOD 1 AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p87",
+   "name": "MOD 1 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p88",
+   "name": "ENVELOPE CURVE",
+   "options": [
+    "EXP",
+    "LIN"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p89",
+   "name": "VCA ENV VELOCITY",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p90",
+   "name": "MOD 2 SOURCE",
+   "min": 0,
+   "max": 26,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p91",
+   "name": "MOD 2 AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p92",
+   "name": "MOD 2 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p93",
+   "name": "MOD 3 SOURCE",
+   "min": 0,
+   "max": 26,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p94",
+   "name": "MOD 3 AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p95",
+   "name": "MOD 3 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p96",
+   "name": "MOD 4 SOURCE",
+   "min": 0,
+   "max": 26,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p97",
+   "name": "MOD 4 AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p98",
+   "name": "MOD 4 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p99",
+   "name": "DELAY 2 TIME",
+   "min": 0,
+   "max": 166,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p100",
+   "name": "DELAY 2 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p101",
+   "name": "DELAY 3 TIME",
+   "min": 0,
+   "max": 166,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p102",
+   "name": "DELAY 3 LEVEL",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p103",
+   "name": "DISTORTION",
+   "min": 0,
+   "max": 199,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p104",
+   "name": "LFO 3 FREQUENCY",
+   "min": 0,
+   "max": 160,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p105",
+   "name": "LFO 3 SHAPE",
+   "options": [
+    "TRI",
+    "REV SAW",
+    "SAW",
+    "SQUARE",
+    "RANDOM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p106",
+   "name": "LFO 3 AMOUNT",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p107",
+   "name": "LFO 3 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p108",
+   "name": "LFO 4 FREQUENCY",
+   "min": 0,
+   "max": 160,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p109",
+   "name": "LFO 4 SHAPE",
+   "options": [
+    "TRI",
+    "REV SAW",
+    "SAW",
+    "SQUARE",
+    "RANDOM"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  },
+  {
+   "key": "p110",
+   "name": "LFO 4 AMOUNT",
+   "min": 0,
+   "max": 200,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p111",
+   "name": "LFO 4 DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p112",
+   "name": "ENV 3 DELAY",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p113",
+   "name": "ENV 3 VELOCITY",
+   "min": 0,
+   "max": 100,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p114",
+   "name": "EXT PEAK AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p115",
+   "name": "EXT PEAK DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p116",
+   "name": "EXT FOLLOWER AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p117",
+   "name": "EXT FOLLOWER DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p118",
+   "name": "VELOCITY AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p119",
+   "name": "VELOCITY DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p120",
+   "name": "MOD WHEEL AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p121",
+   "name": "MOD WHEEL DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p122",
+   "name": "PRESSURE AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p123",
+   "name": "PRESSURE DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p124",
+   "name": "BREATH AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p125",
+   "name": "BREATH DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p126",
+   "name": "FOOT AMOUNT",
+   "min": 0,
+   "max": 198,
+   "default": 99,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "p127",
+   "name": "FOOT DESTINATION",
+   "min": 0,
+   "max": 79,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s0",
+   "name": "SEQ 1 STEP 1",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s1",
+   "name": "SEQ 1 STEP 2",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s2",
+   "name": "SEQ 1 STEP 3",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s3",
+   "name": "SEQ 1 STEP 4",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s4",
+   "name": "SEQ 1 STEP 5",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s5",
+   "name": "SEQ 1 STEP 6",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s6",
+   "name": "SEQ 1 STEP 7",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s7",
+   "name": "SEQ 1 STEP 8",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s8",
+   "name": "SEQ 1 STEP 9",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s9",
+   "name": "SEQ 1 STEP 10",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s10",
+   "name": "SEQ 1 STEP 11",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s11",
+   "name": "SEQ 1 STEP 12",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s12",
+   "name": "SEQ 1 STEP 13",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s13",
+   "name": "SEQ 1 STEP 14",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s14",
+   "name": "SEQ 1 STEP 15",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s15",
+   "name": "SEQ 1 STEP 16",
+   "min": 0,
+   "max": 102,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s16",
+   "name": "SEQ 2 STEP 1",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s17",
+   "name": "SEQ 2 STEP 2",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s18",
+   "name": "SEQ 2 STEP 3",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s19",
+   "name": "SEQ 2 STEP 4",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s20",
+   "name": "SEQ 2 STEP 5",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s21",
+   "name": "SEQ 2 STEP 6",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s22",
+   "name": "SEQ 2 STEP 7",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s23",
+   "name": "SEQ 2 STEP 8",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s24",
+   "name": "SEQ 2 STEP 9",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s25",
+   "name": "SEQ 2 STEP 10",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s26",
+   "name": "SEQ 2 STEP 11",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s27",
+   "name": "SEQ 2 STEP 12",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s28",
+   "name": "SEQ 2 STEP 13",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s29",
+   "name": "SEQ 2 STEP 14",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s30",
+   "name": "SEQ 2 STEP 15",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s31",
+   "name": "SEQ 2 STEP 16",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s32",
+   "name": "SEQ 3 STEP 1",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s33",
+   "name": "SEQ 3 STEP 2",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s34",
+   "name": "SEQ 3 STEP 3",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s35",
+   "name": "SEQ 3 STEP 4",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s36",
+   "name": "SEQ 3 STEP 5",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s37",
+   "name": "SEQ 3 STEP 6",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s38",
+   "name": "SEQ 3 STEP 7",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s39",
+   "name": "SEQ 3 STEP 8",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s40",
+   "name": "SEQ 3 STEP 9",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s41",
+   "name": "SEQ 3 STEP 10",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s42",
+   "name": "SEQ 3 STEP 11",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s43",
+   "name": "SEQ 3 STEP 12",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s44",
+   "name": "SEQ 3 STEP 13",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s45",
+   "name": "SEQ 3 STEP 14",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s46",
+   "name": "SEQ 3 STEP 15",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s47",
+   "name": "SEQ 3 STEP 16",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s48",
+   "name": "SEQ 4 STEP 1",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s49",
+   "name": "SEQ 4 STEP 2",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s50",
+   "name": "SEQ 4 STEP 3",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s51",
+   "name": "SEQ 4 STEP 4",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s52",
+   "name": "SEQ 4 STEP 5",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s53",
+   "name": "SEQ 4 STEP 6",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s54",
+   "name": "SEQ 4 STEP 7",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s55",
+   "name": "SEQ 4 STEP 8",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s56",
+   "name": "SEQ 4 STEP 9",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s57",
+   "name": "SEQ 4 STEP 10",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s58",
+   "name": "SEQ 4 STEP 11",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s59",
+   "name": "SEQ 4 STEP 12",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s60",
+   "name": "SEQ 4 STEP 13",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s61",
+   "name": "SEQ 4 STEP 14",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s62",
+   "name": "SEQ 4 STEP 15",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "s63",
+   "name": "SEQ 4 STEP 16",
+   "min": 0,
+   "max": 101,
+   "default": 0,
+   "display": "int",
+   "dynamic_display": true
+  },
+  {
+   "key": "model",
+   "name": "FILTER MODEL",
+   "options": [
+    "CEM LOW",
+    "CEM HIGH",
+    "CEM BAND",
+    "CEM NOTCH",
+    "CEM PHASER",
+    "LADDER",
+    "SVF LOW/HI",
+    "SVF BP/NTCH",
+    "SALLEN-KEY",
+    "DIODE",
+    "COMB",
+    "FORMANT"
+   ],
+   "default": 0,
+   "qlink_ticks": 3
+  }
+ ]
+}
